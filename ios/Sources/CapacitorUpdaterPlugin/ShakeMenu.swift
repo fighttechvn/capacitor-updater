@@ -129,7 +129,7 @@ extension UIWindow {
         // Show loading indicator
         let loadingAlert = UIAlertController(title: "Loading Channels...", message: nil, preferredStyle: .alert)
         var didCancel = false
-        let loadingIndicator = UIActivityIndicatorView(style: .medium)
+        let loadingIndicator = UIActivityIndicatorView(style: .gray)
         loadingIndicator.translatesAutoresizingMaskIntoConstraints = false
         loadingIndicator.startAnimating()
         loadingAlert.view.addSubview(loadingIndicator)
@@ -257,7 +257,7 @@ extension UIWindow {
 
         // Show progress indicator
         let progressAlert = UIAlertController(title: "Switching to \(name)", message: "Setting channel...", preferredStyle: .alert)
-        let indicator = UIActivityIndicatorView(style: .medium)
+        let indicator = UIActivityIndicatorView(style: .gray)
         indicator.translatesAutoresizingMaskIntoConstraints = false
         indicator.startAnimating()
         progressAlert.view.addSubview(indicator)

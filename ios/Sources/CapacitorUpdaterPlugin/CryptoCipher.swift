@@ -158,11 +158,11 @@ public struct CryptoCipher {
         }
 
         defer {
-            do {
-                try fileHandle.close()
-            } catch {
-                logger.error("Error closing file during checksum")
-                logger.debug("Error: \(error)")
+            // iOS 13+ close() throws; iOS 12 dùng closeFile()
+            if #available(iOS 13.0, *) {
+                try? fileHandle.close()
+            } else {
+                fileHandle.closeFile()
             }
         }
 
