@@ -1,0 +1,18 @@
+<lint-module
+    format="1"
+    dir="/Volumes/Fightech/Projects/fighttech-vibe/play2048-source/node_modules/@capgo/capacitor-updater/android"
+    name=":capgo-capacitor-updater"
+    type="LIBRARY"
+    maven="android:capgo-capacitor-updater:unspecified"
+    agpVersion="8.13.0"
+    buildFolder="build"
+    bootClassPath="/Volumes/Fightech/development/Android/sdk/platforms/android-35/android.jar:/Volumes/Fightech/development/Android/sdk/build-tools/35.0.0/core-lambda-stubs.jar"
+    javaSourceLevel="17"
+    compileTarget="android-35"
+    neverShrinking="true">
+  <lintOptions
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>
